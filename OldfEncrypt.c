@@ -73,6 +73,8 @@ int main() {
 
             fprintf(fptrr, holder);
 
+            
+
             //printf("%s\n", toRep);
         }
     }
